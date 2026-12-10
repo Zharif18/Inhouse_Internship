@@ -1,3 +1,14 @@
 --save-dev <dependencies>          --> used to download dependencies for development purpose 
 
 npm --save-dev jest
+
+yaml - yet another markup language 
+
+
+To create github actions :
+
+.github
+    |
+    |__ workflows
+            |
+            |__ ci-cd.yml or yaml
