@@ -2,7 +2,7 @@ const { add,mul,div,sub }= require('./math.js');
 
 
 test("checking addition function" ,()=>{
-    expect(add(8,10)).toBe(108);
+    expect(add(8,10)).toBe(18);
 })
 
 test("checking multiplication function" ,()=>{

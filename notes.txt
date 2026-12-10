@@ -12,3 +12,50 @@ To create github actions :
     |__ workflows
             |
             |__ ci-cd.yml or yaml
+
+
+
+
+
+
+
+
+
+
+
+Virtualization : 
+
+
+|```````````````````````````````````````````|```````````````````````````````````````|
+|          Virtual Machine                  |              Container                |
+|___________________________________________|_______________________________________|
+|                                           |                                       |                     
+|       Uses Virtualization                 |                                       |                  |
+|```````````````````````````````````````````|```````````````````````````````````````|
+|       Requires full OS                    |                                       |
+|```````````````````````````````````````````|```````````````````````````````````````|
+|         Heavy                             |                                       |
+`````````````````````````````````````````````````````````````````````````````````````
+
+
+
+Docker Networks :
+
+    Flask Container
+        |
+        |
+    Docker Networks
+        |
+        |
+    MySql Networks
+
+
+Docker pull mysql 
+
+docker build -t flask-app .
+
+docker network create two-tire
+
+docker run -d --name mysql --network two-tier -e MYSQL_ROOT_PASSWORD=root -e MYSQL_DATABASE=devops mysql
+
+docker run -d --name flask-app -p 5000:5000 --network two-tier -e MYSQL_HOST=mysql -e MYSQL_USER=root -e MYSQL_PASSWORD=root -e MYSQL_DB=devops flask-app
